@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account</title>
+</head>
+<body>
+    <h1 align="center">Create an Account</h1><br><br>
+
+    <form action="/submit_account" method="post">
+        <legend>Create Your Account</legend><br>
+        
+        <label for="username">Username:</label><br>
+        <input type="text"placeholder="Enter your username"><br><br>
+        
+        <label>Gender</label><br>
+        
+        <input type="radio" id="male">male
+        <input type="radio" id="female">female<br><br>
+        
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <input type="submit" value="Create Account">
+    </form>
+</body>
+</html>
